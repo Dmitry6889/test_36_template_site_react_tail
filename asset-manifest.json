@@ -1,0 +1,42 @@
+{
+  "files": {
+    "main.css": "/test_36_template_site_react_tail/static/css/main.bb27e09c.chunk.css",
+    "main.js": "/test_36_template_site_react_tail/static/js/main.ca4e8cf4.chunk.js",
+    "main.js.map": "/test_36_template_site_react_tail/static/js/main.ca4e8cf4.chunk.js.map",
+    "runtime-main.js": "/test_36_template_site_react_tail/static/js/runtime-main.cdac5718.js",
+    "runtime-main.js.map": "/test_36_template_site_react_tail/static/js/runtime-main.cdac5718.js.map",
+    "static/js/2.c84cb526.chunk.js": "/test_36_template_site_react_tail/static/js/2.c84cb526.chunk.js",
+    "static/js/2.c84cb526.chunk.js.map": "/test_36_template_site_react_tail/static/js/2.c84cb526.chunk.js.map",
+    "static/js/3.8de4308a.chunk.js": "/test_36_template_site_react_tail/static/js/3.8de4308a.chunk.js",
+    "static/js/3.8de4308a.chunk.js.map": "/test_36_template_site_react_tail/static/js/3.8de4308a.chunk.js.map",
+    "static/js/4.e8dd54a9.chunk.js": "/test_36_template_site_react_tail/static/js/4.e8dd54a9.chunk.js",
+    "static/js/4.e8dd54a9.chunk.js.map": "/test_36_template_site_react_tail/static/js/4.e8dd54a9.chunk.js.map",
+    "static/js/5.bab639e3.chunk.js": "/test_36_template_site_react_tail/static/js/5.bab639e3.chunk.js",
+    "static/js/5.bab639e3.chunk.js.map": "/test_36_template_site_react_tail/static/js/5.bab639e3.chunk.js.map",
+    "static/js/6.8e03f44b.chunk.js": "/test_36_template_site_react_tail/static/js/6.8e03f44b.chunk.js",
+    "static/js/6.8e03f44b.chunk.js.map": "/test_36_template_site_react_tail/static/js/6.8e03f44b.chunk.js.map",
+    "static/js/7.9778d11d.chunk.js": "/test_36_template_site_react_tail/static/js/7.9778d11d.chunk.js",
+    "static/js/7.9778d11d.chunk.js.map": "/test_36_template_site_react_tail/static/js/7.9778d11d.chunk.js.map",
+    "static/js/8.72c061b6.chunk.js": "/test_36_template_site_react_tail/static/js/8.72c061b6.chunk.js",
+    "static/js/8.72c061b6.chunk.js.map": "/test_36_template_site_react_tail/static/js/8.72c061b6.chunk.js.map",
+    "index.html": "/test_36_template_site_react_tail/index.html",
+    "static/css/main.bb27e09c.chunk.css.map": "/test_36_template_site_react_tail/static/css/main.bb27e09c.chunk.css.map",
+    "static/js/2.c84cb526.chunk.js.LICENSE.txt": "/test_36_template_site_react_tail/static/js/2.c84cb526.chunk.js.LICENSE.txt",
+    "static/media/App.css": "/test_36_template_site_react_tail/static/media/GeneralSans-VariableItalic.e4ae865b.woff",
+    "static/media/developer-dark.3f07bd13.svg": "/test_36_template_site_react_tail/static/media/developer-dark.3f07bd13.svg",
+    "static/media/developer.ef097afb.svg": "/test_36_template_site_react_tail/static/media/developer.ef097afb.svg",
+    "static/media/mobile-project-1.jpg": "/test_36_template_site_react_tail/static/media/mobile-project-1.0aa0cb76.jpg",
+    "static/media/mobile-project-2.jpg": "/test_36_template_site_react_tail/static/media/mobile-project-2.a5aae786.jpg",
+    "static/media/profile.e166f3e2.jpg": "/test_36_template_site_react_tail/static/media/profile.e166f3e2.jpg",
+    "static/media/ui-project-1.jpg": "/test_36_template_site_react_tail/static/media/ui-project-1.41def4d8.jpg",
+    "static/media/ui-project-2.jpg": "/test_36_template_site_react_tail/static/media/ui-project-2.d2891914.jpg",
+    "static/media/web-project-1.jpg": "/test_36_template_site_react_tail/static/media/web-project-1.dbc2198e.jpg",
+    "static/media/web-project-2.jpg": "/test_36_template_site_react_tail/static/media/web-project-2.f0108702.jpg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.cdac5718.js",
+    "static/js/2.c84cb526.chunk.js",
+    "static/css/main.bb27e09c.chunk.css",
+    "static/js/main.ca4e8cf4.chunk.js"
+  ]
+}
